@@ -1,5 +1,5 @@
 #!/bin/bash
-chgrp $2 $1 && chmod 2770 $1
+chown :$2 $1 && chmod 2770 $1
 echo '"$1"/* {
     daily
     rotate 7
