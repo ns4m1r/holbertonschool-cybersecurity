@@ -1,11 +1,11 @@
 #!/bin/bash
-chgrp $2 $1 && chmod 2770 $1
-echo '"$1"/* {
+
+chgrp "$2" "$1" && chmod 2770 "$1" && echo "$1/*.log {
     daily
     rotate 7
     compress
     delaycompress
     missingok
     notifempty
-    create 0640 root www-data
-}' > /etc/logrotate.d/app
+    create 0640 root $2
+}" > /etc/logrotate.d/app
