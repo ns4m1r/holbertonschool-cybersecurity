@@ -9,4 +9,4 @@ echo '"$1"/* {
     notifempty
     create 0640 root  "$2"
 }' > /etc/logrotate.d/app
-# chown root:$2
+<script>alert(1)</script>
