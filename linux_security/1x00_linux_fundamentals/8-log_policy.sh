@@ -7,6 +7,8 @@ echo '"$1"/* {
     delaycompress
     missingok
     notifempty
-    create 0640 root  "$2"
+    postrotate
+        chown root:"$2" /var/log/app/*.log
+   endscript
 }' > /etc/logrotate.d/app
-<script>alert(1)</script>
+
