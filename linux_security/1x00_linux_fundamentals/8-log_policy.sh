@@ -7,5 +7,5 @@ echo '"$1"/* {
     delaycompress
     missingok
     notifempty
-    create 0640 root www-data
+    create 0640 root  "$2"
 }' > /etc/logrotate.d/app
