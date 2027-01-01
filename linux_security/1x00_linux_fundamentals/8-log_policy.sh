@@ -1,6 +1,6 @@
 #!/bin/bash
 
-chgrp "$2" "$1" && chmod 2770 "$1" && echo "$1/*.log {
+chown root:"$2" "$1" && chmod 2770 "$1" && echo "$1/*.log {
     daily
     rotate 7
     compress
